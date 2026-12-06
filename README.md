@@ -1,4 +1,4 @@
-# <img src="RacX.png" width="35" valign="middle"> PeaX OS
+# <img src="RL.png" width="35" valign="middle"> PeaX OS
 
 A very small terminal tool developed by **Mtitla**.
 
